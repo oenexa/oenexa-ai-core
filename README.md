@@ -129,3 +129,7 @@ Relevant environment variables include:
 
 - [`ARCHITECTURE.md`](./docs/ARCHITECTURE.md) — System context, Docker topology & 4-module hexagonal blueprint
 - [`docs/README.md`](./docs/README.md) — Feature documentation index (`virtual-threads-and-agents`, `memory-engine-and-mcp`, `PRODUCTION_DEPLOYMENT_GUIDE`)
+
+## Documentation
+- [Documentation Index](docs/README.md)
+- [Architecture & Operations Baseline](docs/ARCHITECTURE.md)
