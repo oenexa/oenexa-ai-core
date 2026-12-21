@@ -1,8 +1,8 @@
 # OENEXA AI Core — System Architecture Blueprint
 
 > **Stack:** Java 25 LTS (Virtual Threads, ZGC) | Spring Boot 4.1.1 | PostgreSQL 15/17 (`pgvector`) | Redis 7 | Gradle
-> **Paired UI:** [`oenexa-ai-web`](../oenexa-ai-web) (`http://localhost:5173` dev / `:3000` Docker)
-> **Workspace Map:** [`AI_AGENT_DEVELOPER_REPO_MAPPING.md`](../oenexa-architecture/blueprints/AI_AGENT_DEVELOPER_REPO_MAPPING.md)
+> **Paired UI:** [`oenexa-ai-web`](../../oenexa-ai-web) (`http://localhost:5173` dev / `:3000` Docker)
+> **Workspace Map:** [`AI_AGENT_DEVELOPER_REPO_MAPPING.md`](../../oenexa-architecture/blueprints/AI_AGENT_DEVELOPER_REPO_MAPPING.md)
 
 ## 1. System Context & Container Topology
 
@@ -28,10 +28,10 @@ Dependency rule: `:api` & `:infrastructure` depend inward on `:application` and 
 
 ## 3. Feature Architecture Guides
 
-- [01 — Hexagonal Boundaries & 11 Enterprise Layers](./docs/architecture/01-hexagonal-and-layers.md)
-- [02 — Java 25 Virtual Threads & Autonomous Agent Swarm](./docs/architecture/02-virtual-threads-and-agents.md)
-- [03 — SSD-First Memory Engine V2 & MCP v1.0](./docs/architecture/03-memory-engine-and-mcp.md)
-- [Live LLM Production Deployment Guide](./docs/deployment/PRODUCTION_DEPLOYMENT_GUIDE.md)
+- [01 — Hexagonal Boundaries & 11 Enterprise Layers](architecture/01-hexagonal-and-layers.md)
+- [02 — Java 25 Virtual Threads & Autonomous Agent Swarm](architecture/02-virtual-threads-and-agents.md)
+- [03 — SSD-First Memory Engine V2 & MCP v1.0](architecture/03-memory-engine-and-mcp.md)
+- [Live LLM Production Deployment Guide](deployment/PRODUCTION_DEPLOYMENT_GUIDE.md)
 
 ## 4. Non-Negotiable Quality Invariants
 

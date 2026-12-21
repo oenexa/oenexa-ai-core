@@ -1,6 +1,6 @@
 # Hexagonal Boundaries & 11 Enterprise Layers
 
-> Part of [`oenexa-ai-core` Architecture](../../ARCHITECTURE.md).
+> Part of [`oenexa-ai-core` Architecture](../ARCHITECTURE.md).
 
 ## 1. Hexagonal Rings (`Ring 4 -> Ring 2 -> Ring 1`)
 

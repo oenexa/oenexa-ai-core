@@ -1,6 +1,6 @@
 # SSD-First Memory Engine V2 & MCP v1.0
 
-> Part of [`oenexa-ai-core` Architecture](../../ARCHITECTURE.md).
+> Part of [`oenexa-ai-core` Architecture](../ARCHITECTURE.md).
 
 ## 1. Memory Hierarchy (Effective Working Capacity)
 

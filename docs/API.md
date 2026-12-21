@@ -1,4 +1,4 @@
-﻿# API Specification: oenexa-ai-core
+# API Specification: oenexa-ai-core
 
 > **Synchronous Protocol:** REST (OpenAPI 3.1) / gRPC (HTTP/2)  
 > **Base Path:** /v1  

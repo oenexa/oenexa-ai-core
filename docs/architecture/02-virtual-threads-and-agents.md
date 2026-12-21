@@ -1,6 +1,6 @@
 # Java 25 Virtual Threads & Autonomous Agent Swarm
 
-> Part of [`oenexa-ai-core` Architecture](../../ARCHITECTURE.md).
+> Part of [`oenexa-ai-core` Architecture](../ARCHITECTURE.md).
 
 ## 1. Concurrency Model (Virtual Threads vs. OS Threads)
 
