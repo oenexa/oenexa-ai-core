@@ -124,3 +124,8 @@ Relevant environment variables include:
 | `POSTGRES_USER`, `POSTGRES_PASSWORD`, `POSTGRES_DB` | PostgreSQL credentials and database name for Compose                                        |
 
 `.env.example` is a template, not a production configuration. Copy and customize it only when you need environment-based settings.
+
+## Additional documentation
+
+- [`ARCHITECTURE.md`](./ARCHITECTURE.md) — System context, Docker topology & 4-module hexagonal blueprint
+- [`docs/README.md`](./docs/README.md) — Feature documentation index (`virtual-threads-and-agents`, `memory-engine-and-mcp`, `PRODUCTION_DEPLOYMENT_GUIDE`)
